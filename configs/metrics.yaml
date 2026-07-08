@@ -1,0 +1,29 @@
+# 指标配置文件。
+# 当前版本的实际指标选择写在 src/evaluator.py 中；
+# 这个文件用于说明每种任务建议看哪些指标，后续可以扩展成可配置指标系统。
+metrics:
+  # 文本选择题：看模型选项是否正确。
+  multi_choice:
+    - accuracy
+
+  # 文本生成题：既看严格匹配，也看重合程度和简化 judge。
+  generation:
+    - exact_match
+    - rouge_l
+    - llm_as_judge
+
+  # 图片问答：看最终答案是否正确，以及答案是否能从长回答中抽取出来。
+  image_qa:
+    - accuracy
+    - answer_extraction
+
+  # 音频识别：CER/WER 都是错误率，越低越好。
+  asr:
+    - cer
+    - wer
+
+  # 工程指标：反映速度、费用、稳定性。
+  engineering:
+    - latency
+    - token_cost
+    - failure_rate

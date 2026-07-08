@@ -1,0 +1,33 @@
+# 模型配置文件。
+# 每个 - name 代表一个可评测模型。
+# 运行时可以用 python run_eval.py --models demo_rule_model 指定模型名。
+models:
+  # 离线演示模型：不需要 API key，用规则生成答案，适合第一次跑通项目。
+  - name: demo_rule_model
+    type: demo
+    temperature: 0.0
+
+  # OpenAI-compatible API 示例。
+  # 使用前需要在系统环境变量里配置 OPENAI_API_KEY。
+  - name: openai_gpt_4o_mini
+    type: openai
+    model: gpt-4o-mini
+    api_key_env: OPENAI_API_KEY
+    base_url: https://api.openai.com/v1
+    temperature: 0.0
+
+  # 通义千问 Qwen 示例。
+  # 使用前需要配置 DASHSCOPE_API_KEY。
+  - name: qwen_vl
+    type: qwen
+    model: qwen-vl-plus
+    api_key_env: DASHSCOPE_API_KEY
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    temperature: 0.0
+
+  # 本地 HuggingFace 模型示例。
+  # 第一次运行会下载模型权重，可能比较慢，也可能需要较大显存。
+  - name: local_hf_demo
+    type: local_hf
+    model_path: Qwen/Qwen2.5-0.5B-Instruct
+    max_new_tokens: 128

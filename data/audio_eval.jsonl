@@ -1,0 +1,2 @@
+{"id":"audio_001","modality":"audio","question":"Transcribe the speech in the audio.","image_path":null,"audio_path":"data/assets/hello_world.wav","answer":"hello world","task_type":"asr"}
+{"id":"audio_002","modality":"audio","question":"Transcribe the speech in the audio.","image_path":null,"audio_path":"data/assets/multimodal_eval.wav","answer":"multimodal evaluation","task_type":"asr"}

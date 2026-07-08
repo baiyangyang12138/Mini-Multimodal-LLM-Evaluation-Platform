@@ -1,0 +1,15 @@
+# 数据处理和配置读取
+pandas>=2.0.0
+pyyaml>=6.0.0
+
+# 报告图表和网页展示
+matplotlib>=3.7.0
+streamlit>=1.32.0
+
+# API 请求
+requests>=2.31.0
+
+# HuggingFace 数据集和本地模型
+datasets>=2.18.0
+transformers>=4.40.0
+torch>=2.2.0

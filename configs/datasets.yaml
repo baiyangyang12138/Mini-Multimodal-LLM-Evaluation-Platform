@@ -1,0 +1,17 @@
+# 数据集配置文件。
+# path 指向 JSONL 文件；modality 表示这个数据集主要评测哪种模态。
+datasets:
+  # 文本任务样例：包括选择题和生成题。
+  - name: text_eval
+    path: data/text_eval.jsonl
+    modality: text
+
+  # 图片问答样例。
+  - name: image_eval
+    path: data/image_eval.jsonl
+    modality: image
+
+  # 音频 ASR 样例。
+  - name: audio_eval
+    path: data/audio_eval.jsonl
+    modality: audio

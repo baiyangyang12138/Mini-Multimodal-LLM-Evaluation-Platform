@@ -1,0 +1,2 @@
+{"id":"image_001","modality":"image","question":"The image path name contains a color word. What color is mentioned? Answer with one word.","image_path":"data/assets/red_square.png","audio_path":null,"answer":"red","task_type":"image_qa"}
+{"id":"image_002","modality":"image","question":"The image path name contains a shape word. What shape is mentioned? Answer with one word.","image_path":"data/assets/blue_circle.png","audio_path":null,"answer":"circle","task_type":"image_qa"}

@@ -1,0 +1,3 @@
+{"id":"text_001","modality":"text","question":"Which option is the capital of France? A. Berlin B. Paris C. Madrid D. Rome","image_path":null,"audio_path":null,"answer":"B","task_type":"multi_choice","choices":["A","B","C","D"]}
+{"id":"text_002","modality":"text","question":"What is 12 + 8? Answer with a number only.","image_path":null,"audio_path":null,"answer":"20","task_type":"generation"}
+{"id":"text_003","modality":"text","question":"Choose the largest number. A. 3 B. 17 C. 9 D. 11","image_path":null,"audio_path":null,"answer":"B","task_type":"multi_choice","choices":["A","B","C","D"]}
